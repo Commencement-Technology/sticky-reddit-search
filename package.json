@@ -20,7 +20,7 @@
   "devDependencies": {
     "@types/node": "^22.15.30",
     "@types/query-selector-shadow-dom": "^1.0.4",
-    "@vitest/browser": "^3.2.2",
+    "@vitest/browser": "^3.2.5",
     "dotenv": "^16.5.0",
     "find-up": "^7.0.0",
     "is-ci": "^4.1.0",
